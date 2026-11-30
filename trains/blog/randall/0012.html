@@ -12,14 +12,14 @@
 <meta property="og:type"        content="article" />
 
 <meta property="og:title"       content="Blog: Randall Museum Model Railroad" />
-<meta property="og:description" content="Although the museum is still closed, the situation here is somewhat relaxing; consequently Jim and I ventured to the museum to do some much needed track cleaning -- our concern was that many months of non-usage would make the track harder to clean, and we believe some regular maintenance will help avoid downtimes when it is time to re-open. Luckily we completed that task without any difficulties." />
+<meta property="og:description" content="As indicated in the latest update, I added some LEDs indicating when the turnouts are left thrown on the mainline. After experimenting with some LEDs at home, I’m using a single red LED that is on when the turnouts are thrown:" />
 <meta property="og:image"       content="https://www.alfray.com/trains/blog/randall/img_a0b66a10700aeec179af8ef7f7c6bc455d075009c27d6d575f98fcd05147e284i.jpg" />
 
 <meta name="twitter:card"        content="summary" />
 <!-- meta name="twitter:site"    content="@flickr" / -->
 
 <meta name="twitter:title"       content="Blog: Randall Museum Model Railroad" />
-<meta name="twitter:description" content="Although the museum is still closed, the situation here is somewhat relaxing; consequently Jim and I ventured to the museum to do some much needed track cleaning -- our concern was that many months of non-usage would make the track harder to clean, and we believe some regular maintenance will help avoid downtimes when it is time to re-open. Luckily we completed that task without any difficulties." />
+<meta name="twitter:description" content="As indicated in the latest update, I added some LEDs indicating when the turnouts are left thrown on the mainline. After experimenting with some LEDs at home, I’m using a single red LED that is on when the turnouts are thrown:" />
 <meta name="twitter:image"       content="https://www.alfray.com/trains/blog/randall/img_a0b66a10700aeec179af8ef7f7c6bc455d075009c27d6d575f98fcd05147e284i.jpg" />
 
 <title>Blog: Randall Museum Model Railroad</title>
@@ -247,6 +247,33 @@ td p {
 
 
     <div class="post-container">
+<div class="post-title-container">
+<a class="post-title-link" href="2020-05-24_work_continues_on_the_napa_approach.html">
+    <h2 class="post-title">2020-05-24 - Work Continues on the Napa Approach</h2>
+</a>
+<span class="post-cat" title="Category">
+    <span class="post-cat-label">Category</span>
+    <span class="post-cat-text">
+    
+    <a class="post-cat-link" href="../../blog/randall" title="View All Category Posts">Randall</a>
+    </span>
+</span></div>
+
+<p></p>
+<p><span>As indicated in the latest update, I added some LEDs indicating when the turnouts are left thrown on the mainline. After </span><span style="-webkit-text-decoration-skip:none;color:rgb(17, 85, 204);text-decoration:underline;text-decoration-skip-ink:none"><a href="https://www.alfray.com/trains/blog/train/2020-03-15_dwarf_signal_for_turnout_continued.html" style="color:inherit;text-decoration:inherit">experimenting with some LEDs at home</a></span><span>, I’m using a single red LED that is on when the turnouts are thrown:</span></p>
+<p></p>
+<p style="text-align:center"><span style="-webkit-text-decoration-skip:none;color:rgb(17, 85, 204);text-decoration:underline;text-decoration-skip-ink:none"><iframe width="560" height="315" src="https://www.youtube.com/embed/vWV2SJ7Gg_c" frameborder="0" allowfullscreen></iframe></span></p>
+<p></p>
+<p><span>Eventually I would like to have a little dwarf signal there instead of just a LED protruding from the scenery. I was hoping I could 3D print some at work yet I still don’t have access to the 3D printers due to the lockdown -- there are some dwarf signals available to buy online of course, yet that’s one project where printing my own would be a fun task. I’m not in any hurry and I may be able to access the 3D printers by the time the museum reopens anyway.</span></p>
+<p></p>
+<p><span>Both T151 and T162 have been equipped. Eventually I’ll add one for T150 too. I cannot force the Saturday Operators to pay attention to the signals, yet at least that’s a spot where I can make the layout usage a tiny bit less error prone.</span></p>
+<p></p>
+<hr>
+<p></p>
+
+
+</div>
+<div class="post-container">
 <div class="post-title-container">
 <a class="post-title-link" href="2020-05-02_ongoing_maintenance.html">
     <h2 class="post-title">2020-05-02 - Ongoing Maintenance</h2>
@@ -594,32 +621,6 @@ td p {
 <p/>
 <hr/>
 </div>
-<div class="post-container">
-<div class="post-title-container">
-<a class="post-title-link" href="2020-01-19_arduino_servos_turnouts.html">
-    <h2 class="post-title">2020-01-19 - Arduino/Servos Turnouts</h2>
-</a>
-<span class="post-cat" title="Category">
-    <span class="post-cat-label">Category</span>
-    <span class="post-cat-text">
-    
-    <a class="post-cat-link" href="../../blog/randall" title="View All Category Posts">Randall</a>
-    </span>
-</span></div>
-
-<p><span>Here’s the next thing to for Randall: explore creating turnouts using servos + arduinos, to replace the old twin-coils that fail in the yards.</span></p>
-<p></p>
-<p><span>Let’s take the example of the Stockton yard. The ladder has 8 tracks, and about 9 twin-coil turnouts. At least 2 of them are failing -- they do still throw, but they short. The panel uses route push-buttons that align the track turnouts and the two lead turnouts. There’s a diode matrix on a panel below the yard, and I have a schema for it somewhere in a piece of paper, although that one is simple enough to just recreate the matrix by hand.</span></p>
-<p></p>
-<p style="text-align:center"><span style="-webkit-transform:rotate(0.00rad) translateZ(0px);border:0.00px solid #000000;display:inline-block;height:276.00px;margin:0.00px 0.00px;overflow:hidden;transform:rotate(0.00rad) translateZ(0px);width:796.80px"><img alt="" src="img_7ad00fe91d74f93af666c8bd8dbd9ee420266df43e83eb901173ee0d83853f08i.jpg" style="margin-left:0.00px;margin-top:0.00px" title=""></span></p>
-<p></p>
-<p><span>Let’s say hypothetically I’d want to rebuild the turnout machines in that yard. What are the options?</span></p>
-<p><span></span></p>
-
-<a href="2020-01-19_arduino_servos_turnouts.html">Click here to continue reading...</a>
-<p/>
-<hr/>
-</div>
 
 
 
@@ -641,7 +642,7 @@ td p {
 <div class="bottom-container">
     &nbsp;
     <!-- rg-excl( -->
-    Generated on 2026-07-31 by Rig4j 0.1-Exp-907a6e8
+    Generated on 2026-11-29 by Rig4j 0.1-Exp-907a6e8
     <!-- )rg-excl -->
     &nbsp;
 </div>

@@ -12,15 +12,15 @@
 <meta property="og:type"        content="article" />
 
 <meta property="og:title"       content="Blog: Randall Museum Model Railroad" />
-<meta property="og:description" content="Time for an update on the progress on the layout." />
-<meta property="og:image"       content="https://www.alfray.com/trains/blog/randall/img_f6d39d2952d55816b01f19c8be19600dec4e0f5ac7cd3910305d315fd5363daai.jpg" />
+<meta property="og:description" content="Issue: short push on activation buttons are not detected fast enough by the AIU01 polling." />
+<meta property="og:image"       content="https://www.alfray.com/trains/blog/randall/img_a5b4e46e8796628b49d1d3728e71e05b8909b01ec26bb2de3ff9caaa0dc5ab98d.png" />
 
 <meta name="twitter:card"        content="summary" />
 <!-- meta name="twitter:site"    content="@flickr" / -->
 
 <meta name="twitter:title"       content="Blog: Randall Museum Model Railroad" />
-<meta name="twitter:description" content="Time for an update on the progress on the layout." />
-<meta name="twitter:image"       content="https://www.alfray.com/trains/blog/randall/img_f6d39d2952d55816b01f19c8be19600dec4e0f5ac7cd3910305d315fd5363daai.jpg" />
+<meta name="twitter:description" content="Issue: short push on activation buttons are not detected fast enough by the AIU01 polling." />
+<meta name="twitter:image"       content="https://www.alfray.com/trains/blog/randall/img_a5b4e46e8796628b49d1d3728e71e05b8909b01ec26bb2de3ff9caaa0dc5ab98d.png" />
 
 <title>Blog: Randall Museum Model Railroad</title>
 
@@ -247,6 +247,39 @@ td p {
 
 
     <div class="post-container">
+<div class="post-title-container">
+<a class="post-title-link" href="2018-01-05_activation_buttons.html">
+    <h2 class="post-title">2018-01-05 - Activation Buttons</h2>
+</a>
+<span class="post-cat" title="Category">
+    <span class="post-cat-label">Category</span>
+    <span class="post-cat-text">
+    
+    <a class="post-cat-link" href="../../blog/randall" title="View All Category Posts">Randall</a>
+    </span>
+</span></div>
+
+<p></p>
+<p><span>Issue: short push on activation buttons are not detected fast enough by the AIU01 polling.</span></p>
+<p><span>Solution: use a basic RC to make the signal seem longer.</span></p>
+<p></p>
+<p><span>Experiment at home:</span></p>
+<ul style="margin:0">
+ <li style="line-height:1.15;padding-bottom:0pt;padding-left:0pt;padding-top:0pt"><span>Use a 1000 µF between GND and the input.</span></li>
+ <li style="line-height:1.15;padding-bottom:0pt;padding-left:0pt;padding-top:0pt"><span>Use a 110 Ω R in serie from input to button (to avoid shorting the capacitor).</span></li>
+ <li style="line-height:1.15;padding-bottom:0pt;padding-left:0pt;padding-top:0pt"><span>This results in a hold time of about 5-7 seconds when fully charged.</span></li>
+ <li style="line-height:1.15;padding-bottom:0pt;padding-left:0pt;padding-top:0pt"><span>When powering up, this also activates the input while the capacitor charges.</span></li>
+</ul>
+<p></p>
+<p><span>Quick drawing:</span></p>
+<p style="text-align:center"><span style="-webkit-transform:rotate(0.00rad) translateZ(0px);border:0.00px solid #000000;display:inline-block;height:199.78px;margin:0.00px 0.00px;overflow:hidden;transform:rotate(0.00rad) translateZ(0px);width:453.00px"><img alt="" src="img_a5b4e46e8796628b49d1d3728e71e05b8909b01ec26bb2de3ff9caaa0dc5ab98d.png" style="margin-left:0.00px;margin-top:0.00px" title=""></span></p>
+<p></p>
+<hr>
+<p></p>
+
+
+</div>
+<div class="post-container">
 <div class="post-title-container">
 <a class="post-title-link" href="2017-11-15_progress_update.html">
     <h2 class="post-title">2017-11-15 - Progress Update</h2>
@@ -509,36 +542,6 @@ td p {
 <p/>
 <hr/>
 </div>
-<div class="post-container">
-<div class="post-title-container">
-<a class="post-title-link" href="2016-10-23_simulation_programming.html">
-    <h2 class="post-title">2016-10-23 - Simulation & Programming</h2>
-</a>
-<span class="post-cat" title="Category">
-    <span class="post-cat-label">Category</span>
-    <span class="post-cat-text">
-    
-    <a class="post-cat-link" href="../../blog/randall" title="View All Category Posts">Randall</a>
-    </span>
-</span></div>
-
-<p><span>We did a "simulation" yesterday at Randall using JMRI, a simple Jython script and time-based automation as indicated previously.</span></p>
-<p></p>
-<p><span>For the Passenger automation:</span></p>
-<ul style="margin:0">
- <li style="line-height:1.15;padding-bottom:0pt;padding-left:0pt;padding-top:0pt"><span>We used the half/full/half speed scheme.</span></li>
- <li style="line-height:1.15;padding-bottom:0pt;padding-left:0pt;padding-top:0pt"><span>Block-wise, the idea is to stop on 370 on the Summit.</span></li>
-</ul>
-<p><span>For the Branchline automation, Jim decided on a "full speed" scheme, relying on DCC momentum.</span></p>
-<p></p>
-<p><span>Whenever possible I'd like to use block detection rather than IR sensors. It may not be a choice for the Branchline, but that remains to be seen by crawling under the layout and decoding the Branchline panel more closely. If not, I'll do IR sensors.</span></p>
-<p></p>
-<p><span></span></p>
-
-<a href="2016-10-23_simulation_programming.html">Click here to continue reading...</a>
-<p/>
-<hr/>
-</div>
 
 
 
@@ -560,7 +563,7 @@ td p {
 <div class="bottom-container">
     &nbsp;
     <!-- rg-excl( -->
-    Generated on 2026-07-31 by Rig4j 0.1-Exp-907a6e8
+    Generated on 2026-11-29 by Rig4j 0.1-Exp-907a6e8
     <!-- )rg-excl -->
     &nbsp;
 </div>
